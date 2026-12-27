@@ -27,7 +27,7 @@ or seize funds.
 | | |
 | --- | --- |
 | Network | GenLayer Studionet (testnet) |
-| Contract address | `0x64E548D037635C730DD2d343Dbe3a1A742f7674d` (GenLayer Studionet) — see `DEPLOYMENTS.md` |
+| Contract address | `0x990A4A9FDEcccD63b1d24135b9482b8e391D17ad` (GenLayer Studionet) — see `DEPLOYMENTS.md` |
 | Contract source | `contract/truth_market.py` (identical copy at the repository root: `truth_market.py`) |
 | Constructor arguments | None |
 | Helper page | `truth_market_helper.html` (static function list + Studio/explorer links) |
